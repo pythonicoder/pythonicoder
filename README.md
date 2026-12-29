@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Sinan 👋
 
-<!--
-**pythonicoder/pythonicoder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer and Software Engineering student based in Warsaw.
+I work mostly with **Python** and **C**, and I enjoy algorithms,
+data structures and system performance.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Ritim Rota](https://github.com/pythonicoder/ritim-rota)**: walking-tour planner that builds routes from real map data and adds a soundtrack
+- **[Fly-in](https://github.com/pythonicoder/fly-in)**: drone routing simulation using Dijkstra and A*
+- **[A-Maze-ing](https://github.com/pythonicoder/A-Maze-ing)**: maze generator and shortest-path solver (team project)
+- **[CodeAssistX](https://github.com/pythonicoder/CodeAssistX)**: web tool that explains Python code with ASTs, flowcharts and AI
+- **[push_swap](https://github.com/pythonicoder/push_swap)**: stack sorting in C with radix sort
+
+## Tech
+
+Python · C · React · FastAPI · Git · Linux
+
+## Contact
+
+[Website](https://sinankasikci.com) · [LinkedIn](https://www.linkedin.com/in/sinan-kasikci-b784752b4/)
